@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> CRAFTSVILLA - Create.Connect.Relax</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img class="logotext" src="pictures/CRAFTSVILLA (1).png"alt="logo">
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+             <a href="booking.html">Booking</a>
+              <a href="feedback.html">Feedback</a>
+               <a href="gallery.html">Gallery</a>
+            </nav>
+        </header>
+       <section id="feedback">
+        <h2>We Would Love to hear from you!</h2>
+         <div class="feedback-box">
+    <p>Your feedback helps us make our workshops better for everyone. Please share your experience with us!</p>
+
+    <form class="feedback-form">
+
+      <div class="form-row">
+        <label for="fb-name">Name</label>
+        <input type="text" id="fb-name" name="fb-name" placeholder="Your name" required>
+      </div>
+
+      <div class="form-row">
+        <label for="fb-email">Email</label>
+        <input type="email" id="fb-email" name="fb-email" placeholder="Your email" required>
+      </div>
+
+      <div class="form-row">
+        <label for="workshop-attended">Workshop Attended</label>
+        <select id="workshop-attended" name="workshop-attended">
+          <option value="">Select</option>
+          <option value="mosaic">Mosaic Art</option>
+          <option value="watercolor">Watercolor Painting</option>
+          <option value="canvas">Canvas Painting</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label for="favorite-part">What did you like best?</label>
+        <textarea id="favorite-part" name="favorite-part" rows="3"></textarea>
+      </div>
+
+      <div class="form-row">
+        <label for="improve">How can we improve your experience?</label>
+        <textarea id="improve" name="improve" rows="3"></textarea>
+      </div>
+
+      <div class="form-row">
+        <label>Would you recommend CRAFTSVILLA to others?</label>
+        <input type="radio" id="recommend-yes" name="recommend" value="yes">
+        <label for="recommend-yes">Yes</label>
+        <input type="radio" id="recommend-maybe" name="recommend" value="maybe">
+        <label for="recommend-maybe">Maybe</label>
+        <input type="radio" id="recommend-no" name="recommend" value="no">
+        <label for="recommend-no">No</label>
+      </div>
+
+      <div class="form-row">
+        <label for="permission">Share feedback publicly?</label>
+        <input type="checkbox" id="permission" name="permission">
+        <label for="permission">I give CRAFTSVILLA permission to share my feedback.</label>
+      </div>
+
+      <div class="form-row">
+        <label for="upload-image">Upload Image</label>
+        <input type="file" id="upload-image" name="upload-image" accept="image/*">
+      </div>
+
+      <button class="submit-btn" type="submit">Send Feedback</button>
+    </form>
+  </div>
+
+        </section>
+        </body>
+        </html>

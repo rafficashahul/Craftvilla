@@ -1,0 +1,194 @@
+*
+{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body{
+    background: linear-gradient(to left, #ade7f3, #f0fcc4);
+}
+header{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding:20px 40px;
+    background: linear-gradient(to left, #0ebdd8, #c1f20f);
+}
+nav a{
+    font-size: 20px;
+    text-decoration:none ;
+    margin:20px;
+  
+    color:#032952;
+}
+.main-content 
+{
+    background-image: url("pictures/community-art.jpg");
+    min-height:50vh;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 60px;
+}
+.main-content h1{
+    font-size: 100px;
+    color: rgb(6, 11, 73);
+}
+.main-content p{
+    font-size: 50px;
+    color:rgb(14, 35, 227);
+}
+.book-btn,.booknow,.submit-btn
+{
+border-radius: 20px;
+padding:20px 50px;
+background-color: rgb(5, 155, 255);
+border: none;
+margin:30px;
+cursor: pointer;
+}
+.about-content 
+{
+    text-align: center;
+     padding: 10px 20px;
+}
+.about-content h2,section h2
+{
+color:blue;
+text-align: center;
+margin:1rem;
+font-size: 2rem;
+text-decoration:dashed;
+}
+.about-content p,.advantages p
+{
+    color:black;
+    font-size:20px;
+}
+.service-container,.bookingpage{
+  display: flex;  
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;       
+  padding: 20px 40px;   
+   gap:3rem;
+}
+.service-card,.booking {
+  width: 250px;        
+  min-height:50vh;   
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  text-align: center;
+}
+.service-card img,.booking img {
+  width: 250px;          
+  height: 200px;           
+}
+.advantages{
+    display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px 40px;
+    font-size: 20px;
+}
+footer {
+  background: #067e96;
+  color: #fff;
+  padding: 40px 20px 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.footer-container h3,
+.footer-container h4 {
+  margin-bottom: 10px;
+}
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  text-decoration: underline;
+}
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 6px;
+}
+.footer-links a:hover {
+  text-decoration: underline;
+}
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #ccc;
+}
+.gallery
+{
+display:flex;
+gap:20px;
+justify-content: center;
+flex-wrap: wrap;
+}
+.gallery img {
+ width: 250px;          
+  height: 200px;  
+  object-fit:cover;
+  cursor:pointer;        
+  border-radius: 10px;
+}
+.gallery-img:hover {
+  transform: scale(1.05);
+}
+
+.booknow
+{
+padding:8px 16px;
+margin:10px;
+}
+.booking-box,.feedback-box
+{
+  max-width: 50%;
+  margin:auto;
+  padding:30px;
+  border-radius: 10px;
+  font-size: 1rem;
+  border: 2px solid;
+}
+.booking-box h1,
+.booking-box p,.feedback-box p
+{ 
+  text-align: center;
+  margin-bottom: 20px;
+}
+.form-row{
+  display:flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.form-row label{
+  width:150px;
+  text-align: left;
+}
+.form-row input,
+.form-row select,
+.form-row textarea {
+  flex: 1;                  
+  padding: 8px;
+}
+.submit-btn
+{
+  display: block;
+  margin:20px auto 0;
+}
